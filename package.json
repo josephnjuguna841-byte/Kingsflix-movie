@@ -1,0 +1,9 @@
+{
+  "name": "kings-movie-telegram-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kings Movie Telegram bot for Vercel",
+  "engines": {
+    "node": ">=18"
+  }
+}
